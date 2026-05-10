@@ -1,0 +1,193 @@
+Herramientas que he ido aprendiendo y comandos para usarlas 
+UNA BUENA PRACTICA ES CORRER LA APLICACION DESDE LA CONSOLA O TERMINAL (Cntrl + `)
+*Primero instale las extenciones de Python en VSCODE
+--Pylint: Esta me ayuda a detectar errores en el codigo incluso antes de ejecutarlos
+--Paleta de comandos: (Command + Shift + P)
+--Format Document: Le da forma estetica al codigo (Shift + Option + F)
+
+Configuracion adicional, relacionada con format Document--> En setting de VSCODE se puede configurar que cada vez que se guarde el codigo el formato de arreglo 
+
+Implementaciones
+Un lenguaje de programacion es un serie de reglas, python es un lenguaje de alto nivel que podemos leer. Aunque no sea el lenguaje que termina interpretando la maquina. 
+
+Las implementaciones en este caso las de python, nos permiten escribir codigo y traducirlo a lenguaje de maquina. Sin estas implementaciones ubiese sido necesario escribir codigo para cada hardware y sistema operativo.
+
+    -CPython
+    -PyPy
+    -Jthon
+    -IronPython
+    -Brython
+
+42:42 Video de aprende Python ahora! Curso completo e intensivo desde cero -- HolaMundo
+-------------------------------------------------------------------VARIABLES 
+Cuando creamos una variable python asigna un valor en memoria RAM. y cuando le damos el valor a la varible y la llamamos hacemos referencia es a ese espacio en la memoria.
+    -Cuando declaramos una variable no podemos iniciar con un numero
+    -Cuando declaramos una variable no podemos iniciar con un numero seguido de una letra
+    *Usos correctos en la declaracion de variable 
+    nombre_curso = "Ultimate Python"
+    nombre1 = "Hola"
+    NOMBRE_CURSO = "Mundo"
+    NoMbRe_CuRsO = "Chanchito Feliz"
+    NombreCurso = "BUBA"
+
+Para agregar mas de una variable a una funcion se separan por comas.
+    print(nombre_curso, nombre1, NOMBRE_CURSO, NoMbRe_CuRsO, NombreCurso)
+
+-------------------------------------------------------------------STRINGS
+Utilizamos strings para almacenar valores en letras como un texto, una palabra, una frase. 
+    Por ejemplo 
+    nombre_curso = "Ultimate Python"
+        VARIABLE        STRING
+
+Si queremos agrupar mas informacion dentro del string utilizamos """Ultimate python,
+este curso contempla todos los detalles que necesitas
+para aprender para encontrar un trabajo como programador."""
+
+len -->Es una funcion que determina la longitud de un String 
+    Por ejemplo print(len(nombre_curso))
+    Este comando utiliza la funcion para imprimir la cantidad de caracteres que hay dentro del valor de la variable.
+print(nombre_curso[0]) --> Este comando nos permite ir a una posicion del estring. Las posiciones empienzan en 0,1,2,3,4,5. etc, En el caso del ejemplo el valor presentado es U por el valor del string nombre_curso = "Ultimate Python"
+
+
+print(nombre_curso[0:8]) -->Busca desde la posion inicial hasta la 8 del valor del string
+
+print(nombre_curso[9:]) -->Busca la posicion 9 y autocompleta hasta el final del string
+
+print(nombre_curso[:8]) --> Asume el valor inicial 0 y completa hasta la posicion 8 del string
+
+print(nombre_curso[:]) --> Asume el valor inicial y autocompleta 
+hasta el final del string
+
+-------------------------------------------------------------------FORMATO DE STRING
+
+nombre = "Osvaldo"
+apellido = "Serrant"
+nombre_completo = nombre + " " + apellido
+print(nombre_completo)
+
+Aunque si es una forma de concatenar string no es la mas elegante y funcional. por otro lado tenemos por el operador de formateo de strings.
+
+nombre = "Osvaldo"
+apellido = "Serrant"
+nombre_completo = f"{nombre} {apellido}"
+print(nombre_completo)
+
+Siempre y cuando colequemos los objetos en los parentesis de llave y lo coloquemos dentro dentro de un operador de string  f"{nombre} {apellido}" podemos escribir la expresion que queramos.
+    por ejemplo 
+
+Nombre = "Osvaldo"
+apellido = "Serrant"
+nombre_completo = f"{nombre [0]} {2 + 5}" -->Determiando posicion de caracteres
+print(nombre_completo)
+
+-------------------------------------------------------------METODOS DE STRINGS
+Un metodo es una funcion que se encuentra dentro de un objeto.
+
+animal = "chanchito feliz"
+print(animal.upper()) --> El metodo upper transforma todos los valores del string en mayusculas
+
+print(animal.lower()) --> El metodo lower transforma todos los valores del string en minusculas
+
+print(animal.capitalize()) --> El metodo capitalize transforma la primera letra del string en minusculas y las demas en minusculas
+
+print(animal.title()) --> El metodo title convierte el inicio de cada palabra del string en mayuscula
+
+print(animal.strip().capitalize()) --> En este comando estamos encadenando los metodos. el metodo strip elimina todos los espacios de la derecha y de izquierda del string. Encadenado con el metodo capitalize elimino los espacios y agrego la primera letra mayuscula.
+
+L-left lstrip --> Elimina los espacios a la izquierda
+R-Rigt rstrip --> Elimina los espacios de la derecha
+
+print(animal.find("iz")) --> El metodo find te permite buscar una cadena de caracteres devolviendote el indice.
+    Resultado= 13
+
+Por el contrario si agregamos un valor que no se encuentre en el string el valor sera el siguiente 
+
+    1:10:45 Video de aprende Python ahora! Curso completo e intensivo desde cero -- HolaMundo
+animal = "cHanCHito feliz"
+print(animal.find("hI"))
+-1 --> no exite en el string 
+
+print(animal.replace("cH", "j")) --> El metodo replace remplaza valoeres de un string, pero en necesario agregar ambos valores. El que va a buscar y el que va a reemplazar, si este no se encuentra simplemente no hace nada.
+
+print("nCH" in animal) --> La funcion in valida la existebcia de un valor en el string, imprimiendo True o False
+print("nCH" not in animal) --> Agregando not le agremos una forma distinta de buscar el valor de un string
+
+-------------------------------------------------------------Secuencias de escape
+ En las secuencias de escape podemos modificar los simbolos que utilizamos para delimitar al imprimir un valor 
+
+ # "
+# \'
+# \\
+# \n
+
+curso = "ultimate \npython\""
+print(curso)
+
+-------------------------------------------------------------Numeros 
+
+numero = 2  # integer
+desimal = 1.2  # float
+imaginario = 2 + 2j  # J en pyhton en es el numero imaginario
+
+
+numero = numero + 2  # camnbiamos el valor de nuemro y le sumamos 2
+# Esto de puede realizar con las operaciones de abajo
+numero += 5  # a la varible numero suma 5
+numero *= 5  # a la varible numero multiplica 5
+numero -= 5  # a la variable numero resta 5
+numero /= 5  # a la variable numero divide 5
+
+print("numero", numero)
+print(1 + 3)
+print(1 - 3)
+print(1 * 3)
+print(1 / 3)
+print(1 // 3)  # Solo sacamos el numero entero de la operacion
+# Sacamos lo que sobre de la divicion 3 cabe 2 veces em el 8 y lo que sobra son 2
+print(8 % 3)
+print(2 ** 3)  # Para elevar numero en potencia
+
+
+-----------------------------------Modulo math
+# --> round devuelve el numero al cual ss encuentre mas cerca
+import math
+print(round(1.3))
+print(round(1.7))
+print(round(1.5))
+
+# -->abs Nos entrega el valor absoluto del numero que le pasemos(Quita el signo negativo)
+print(abs(-55))
+print(abs(77))
+
+# El modulo es otro archivo que podemos importar y tiene codido python en este caso el mmodulo math
+# https://docs.python.org/3/library/math.html
+# .ceil --> toma el numero y lo lleva al superior mas cercano
+print(math.ceil(1.1))
+
+# .floor --> toma el numero y lo lleva al mas cercano hasta abajo
+print(math.floor(1.9999999))
+
+# .isnan -->  Duelve el valor que no corresponde a un numero
+print(math.isnan(22))
+# print(math.isnan("22"))
+
+# .pow --> nos permite elevar un nummero a la potencia
+print(math.pow(10, 2))  # =100
+
+# .sqrt --> Saca la raiz cuadrada de un numero
+print(math.sqrt(9))
+
+------------------------------------conversion de tipos
+
+#En python existen varias funciones nativas para traducir el valor introducido por el usuario 
+
+# int () --| Interpreta el dato com un integer
+# str () --| Interpreta el dato com una string
+# float()--| Interpreta el dato com un float
+# bool() --| Interpreta el dato com un boolean \ Tomo el dato y lo evalua con true o false 
+
+print (bool("")) --| False
+print (bool("0"))--| True
+print (bool(None))--| False
+print (bool(" "))--| True
+print (bool(0))--| False

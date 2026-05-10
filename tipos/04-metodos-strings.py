@@ -1,0 +1,10 @@
+animal = "cHanCHito feliz"
+print(animal.upper())
+print(animal.lower())
+print(animal.capitalize())
+print(animal.title())
+print(animal.strip().capitalize())
+print(animal.find("hI"))
+print(animal.find("CH"))
+print(animal.replace("cH", "j"))
+print("nCH" in animal)
